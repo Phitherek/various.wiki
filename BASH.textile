@@ -1,0 +1,3 @@
+Welcome to the project description wiki for the BASH branch. Here I will try to describe, how the scripts, that I upload to this branch, work and what to use them for. Choose the project from the list below:
+
+* [[RSAChn]]
