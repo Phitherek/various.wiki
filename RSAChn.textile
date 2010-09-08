@@ -9,4 +9,7 @@ Setup is very simple. You copy the script wherever you want (I recommend USB Dri
 h3. Known issues
 
 1. No RSA keys in ~/.ssh - then your RSA keys are left in ~/.ssh and you must delete them manually. Be careful of that!
-2. gnome-keyring-daemon - better kill it before using this script, because it tries to "manage" RSA keys in its own way, definitely not compatible with this script. I had problems on "simple" distributions with it.
+2. gnome-keyring-daemon - better kill it before using this script, because it tries to "manage" RSA keys in its own way, definitely not compatible with this script. I had problems on "simple" distributions with it:
+
+- I was prompted by gnome-keyring for password to my RSA only once and then not - it means if I use the other computer, everyone can have access to my GitHub...
+- When I used other key and then I ran RSAChn, gnome-keyring somehow locked the changed RSA keys and used the previous ones... It' s really a mysterious system...
