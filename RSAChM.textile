@@ -1,9 +1,9 @@
 RSAChM is a small mod of [[RSAChn]] that changes the permissions of RSA keys after copying them.
 
-h2. Setup
+h3. Setup
 
 Setup as in [[RSAChn]], but in directory name change "rsachn" to "rsachm".
 
-h2. Known isssues
+h3. Known isssues
 
 As in [[RSAChn]].
