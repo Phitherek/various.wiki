@@ -1,0 +1,37 @@
+The battery tools consist of two programs, one very small and one not so small. Both of them are based on Linux _acpi_ command. The first one, battery_check, just reads the output of _acpi_ and shows information about battery and adapter in Polish, so it' s not much sophisticated one. It is now in version 0.1 and is to stay like that, I think. The second one, battery_notifier, is much more interesting. It is a program designed to run in background and show information about battery and adapter by system notifications (notify-send). It is completely configurable from version 0.2 and supports two languages - English and Polish. It also supports warning sound when battery is running out of power. So if you have problems with one of native power managers (like me), you should try this one.
+
+*Getting them*
+Both sources are available on branch cpp of my various GitHub repo for download.
+
+*Compilation*
+Both programs are to be compiled with g++ like this: _g++ -o program_name program_name.cpp_, where program_name is the name of the program.
+
+*Dependencies*
+Both programs depend on Linux _acpi_ command, you must have it installed in your system for them to work. For battery_notifier, it is also necessary to have _notify-send_ command installed.
+
+*battery_notifier configuration*
+battery_notifier has its own configuration file for every user and a special format of configuration. The config file should be located at _~/.battery_notifier/config_ and should be in the following format:
+[config_start]
+[key]
+value
+[key]
+value
+...
+[key]
+value
+[config_end]
+The config_start and config_end are required. All the rest is not necessary, as program has its precompiled defaults, but I recommend to set everything anyway, because it was set up mainly for my use.
+Config keys and defaults:
+lang - Language used by program (valid values: en/pl, default: pl)
+snd - Determines if the warning sound is to be played (valid values: on/off, default: on)
+sndfile - Sets the warning sound file (default: /home/phitherek/zyn/low_battery.wav)
+sndplr - Sets the player that should play the warning sound (default: mplayer)
+errdelay - Sets the delay of error/low battery messages (in seconds) (valid values: digits, default: 30)
+infodelay - Sets the delay of information messages (in seconds) (valid values: digits, default: 10)
+adinfo - Determines if information about adapter is to be displayed (valid values: on/off, default: on)
+battinfo - Determines if information about battery is to be displayed (valid values: on/off, default: on)
+lowlev - Determines the level of power (in %), below which program will notify about low battery level (valid values: digits from 0 to 100, default: 10)
+critlev - Determines the level of power (in %), below which program will notify about critical battery level (valid values: digits from 0 to 100, default: 5)
+emptylev - Determines the level of power (in %), below which program will notify about almost empty battery (valid values: digits from 0 to 100, default: 1)
+
+I hope that you will find these programs useful. I do ;).
