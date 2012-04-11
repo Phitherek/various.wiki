@@ -4,7 +4,7 @@ The battery tools consist of two programs, one very small and one not so small. 
 Both sources are available on branch cpp of my various GitHub repo for download.
 
 *Compilation*
-Both programs are to be compiled with g++ like this: _g++ -o program_name program_name.cpp_, where program_name is the name of the program.
+Both programs are to be compiled with g++ like this: _g++ -o program-name program-name.cpp_, where program-name is the name of the program.
 
 *Dependencies*
 Both programs depend on Linux _acpi_ command, you must have it installed in your system for them to work. For battery_notifier, it is also necessary to have _notify-send_ command installed.
@@ -33,5 +33,6 @@ battinfo - Determines if information about battery is to be displayed (valid val
 lowlev - Determines the level of power (in %), below which program will notify about low battery level (valid values: digits from 0 to 100, default: 10)
 critlev - Determines the level of power (in %), below which program will notify about critical battery level (valid values: digits from 0 to 100, default: 5)
 emptylev - Determines the level of power (in %), below which program will notify about almost empty battery (valid values: digits from 0 to 100, default: 1)
+If the format of the configuration is invalid or program can not open config file, it will not start.
 
 I hope that you will find these programs useful. I do ;).
