@@ -4,7 +4,7 @@ The battery tools consist of two programs, one very small and one not so small. 
 Both sources are available on branch cpp of my various GitHub repo for download.
 
 *Compilation*
-Both programs are to be compiled with g++ like this: _g++ -o program-name program-name.cpp_, where program-name is the name of the program. Version 0.3 of battery_notifier needs adding `pkg-config --cflags --libs libnotify`.
+Both programs are to be compiled with g++ like this: _g++ -o program-name program-name.cpp_, where program-name is the name of the program. Version 0.3 of battery _ notifier needs adding `pkg-config --cflags --libs libnotify`.
 
 *Dependencies*
 Both programs depend on Linux _acpi_ command, you must have it installed in your system for them to work. For battery_notifier, it is also necessary to have _notify-send_ command installed and for version 0.3 - development version of libnotify to compile, runtime for notifications to work.
