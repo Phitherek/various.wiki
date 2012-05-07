@@ -1,5 +1,7 @@
 Stream-To-Me is a simple client-server network application using TCP protocol and port 3490 to transfer messages via stream sockets from Client to Server. It was mostly built as my first step on socket network programming and based on “Beej’ s Guide to Network Programming: Using Internet Sockets” tutorial (which I strongly recommend). However, I am planning to use it as a kind of open communication for a while, so that everyone will be able to send me messages.
 
+Compilation: For client use _g++ -o ph_stm_client ph_stm_client.cpp_, for server use _g++ -o ph_stm_server ph_stm_server.cpp `pkg-config --cflags --libs libnotify`_
+
 The usage is very simple. The client program is in the infinite loop, which tells you to select an option s or q (send or quit). If you choose s, it asks you for the hostname, tries to connect, and then asks for the message. The server program is also in infinite loop, listening for connection, accepting, recv-ing and displaying a message and a notification via libnotify. It runs on localhost, obviously.
 
 Testing: You can help me test the program by sending some messages at phitherek.dyndns.org, port 3490.
