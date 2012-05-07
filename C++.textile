@@ -1,3 +1,5 @@
 Welcome to the project description wiki for C++ branch. Here I will try to describe how my programs, which I upload to this branch, work and what to use them for. Choose project from the list below:
 
 * [[Battery tools]]
+* [[Fire-To-Me UDP Packet Communication]]
+* [[Stream-To-Me TCP Communication]]
