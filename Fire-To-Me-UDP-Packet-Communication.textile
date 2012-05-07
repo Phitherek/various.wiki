@@ -4,6 +4,6 @@ Compilation: For sender use _g++ -o ph_ftm_sender ph_ftm_sender.cpp_, for receiv
 
 The usage is very simple. The sender program is in the infinite loop, which tells you to select an option s or q (send or quit). If you choose s, it asks you for the hostname, and then for the message. The receiver program is also in infinite loop, recvfrom-ming incoming packets and displaying a message and a notification via libnotify. It runs on localhost, obviously.
 
-WARNING: As this is the nature of the UDP protocol and unconnected datagram sockets, the packets may not arrive at the Receiver at all. If you want to be sure, that your message arriver, use Stream-To-Me.
+WARNING: As this is the nature of the UDP protocol and unconnected datagram sockets, the packets may not arrive at the Receiver at all. If you want to be sure, that your message arrives, use Stream-To-Me.
 
 Testing: You can help me test the program by firing some packets at phitherek.dyndns.org, port 4950.
