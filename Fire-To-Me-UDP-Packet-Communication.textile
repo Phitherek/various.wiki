@@ -1,5 +1,7 @@
 Fire-To-Me is a simple client-server network application using UDP protocol and port 4950 to transfer messages via packets from Sender to Receiver. It was mostly built as my first step on socket network programming and based on "Beej' s Guide to Network Programming: Using Internet Sockets" tutorial (which I strongly recommend). However, I am planning to use it as a kind of open communication for a while, so that everyone will be able to fire me with packets.
 
+Compilation: For sender use _g++ -o ph_ftm_sender ph_ftm_sender.cpp_, for receiver use _g++ -o ph_ftm_receiver ph_ftm_receiver.cpp `pkg-config --cflags --libs libnotify`_
+
 The usage is very simple. The sender program is in the infinite loop, which tells you to select an option s or q (send or quit). If you choose s, it asks you for the hostname, and then for the message. The receiver program is also in infinite loop, recvfrom-ming incoming packets and displaying a message and a notification via libnotify. It runs on localhost, obviously.
 
 Testing: You can help me test the program by firing some packets at phitherek.dyndns.org, port 4950.
