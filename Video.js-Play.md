@@ -1,0 +1,1 @@
+Video.js Play is a PHP script that enables you to play any video using the great Video.js HTML5 Video Player. Just pass two GET variables to it: file - containing path to a video file and type - containing a MIME type of the video e. g. video/ogg or video/webm etc. It works on any browser compatible with given video format (see videojs.com for details).
