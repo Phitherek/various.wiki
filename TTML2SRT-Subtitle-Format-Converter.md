@@ -13,7 +13,7 @@ or create a shell alias.
 `./TTML2SRT input.xml output.srt`
 where:
 * _input_ is the input file name
-* _output is the output file name
+* _output_ is the output file name
 
 # Features
 * Verbosity - TTML2SRT outputs almost every parse action that takes place, so that you can easily debug them.
