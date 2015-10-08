@@ -10,6 +10,6 @@ Usage:
 
 * off - disables screen blanking
 * default - sets up default screen blanking
-* <number_of_seconds> - sets up screen blanking after a defined number of seconds
+* \<number_of_seconds\> - sets up screen blanking after a defined number of seconds
 
 Enjoy!
