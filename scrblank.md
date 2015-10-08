@@ -6,7 +6,7 @@ There is a DEFAULT variable in the script which defines the default screen blank
 
 Usage:
 
-./scrblank [off|default|<number_of_seconds>]
+./scrblank [off|default|\<number_of_seconds\>]
 
 * off - disables screen blanking
 * default - sets up default screen blanking
