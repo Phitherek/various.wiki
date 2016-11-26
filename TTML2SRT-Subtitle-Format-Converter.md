@@ -21,8 +21,9 @@ where:
 * Not really tested - I used it to convert one TTML file so far, well, worked quite well but the produced subtitles were not always timed and two lines had not shown up (do not know if it is my code, subtitles or the player I used, I suppose there were errors in this file but I had written TTML2SRT in such a way that it can handle them).
 * Some error-repairing - As I mentioned above, TTML2SRT can even parse files with format errors and I mean here especially time format (errors like missing zeroes or miliseconds). It also converts time format to SRT and adds additional zeroes.
 
-#Github page:
-https://github.com/ivartj/ttml2srt
+#Github code page:
+You can download it from here:
+https://github.com/Phitherek/various/tree/cpp
 
 # Help
 If you need additional help or want to report an issue, contact me at phitherek[at]gmail[dot]com or use GitHub' s Issue system.
